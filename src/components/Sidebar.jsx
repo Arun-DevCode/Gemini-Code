@@ -25,7 +25,7 @@ const routePaths = [
 
 function Sidebar() {
   return (
-    <section className="bg-blue-800 p-2 h-full">
+    <section className="bg-blue-800 p-4 h-full">
       <div className="side-bar-header">
         <h1 className="text-white font-medium font-serif">Cryptozie</h1>
 
@@ -38,6 +38,8 @@ function Sidebar() {
             ))}
           </div>
         </div>
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem in vitae tempora quisquam vero illo labore architecto modi quibusdam, asperiores nam saepe magni tenetur maxime? Ea deleniti aliquam libero maiores!</p>
       </div>
     </section>
   );

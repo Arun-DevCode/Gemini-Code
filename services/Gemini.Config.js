@@ -2,7 +2,7 @@ import { GoogleGenAI } from "@google/genai";
 
 // Initialize Gemini AI
 const ai = new GoogleGenAI({
-  apiKey: process.env.GOOGLE_GENAI_API_KEY, // store your key securely
+  apiKey: '', // store your key securely
 });
 
 async function getVideoAutomatedContent(videoDesc) {
@@ -20,7 +20,7 @@ Input:
 Task:
 - Compare the searchItem against each user's teaching and needs arrays.
 - Scoring: 100% exact match, 50% substring, 0% otherwise.
-- Return only users with matchPercentage > 0.
+- Return only users with matchPercentage > 10.
 - Output ONLY a JSON array with objects: { name, matchPercentage }.
 `;
 
